@@ -1,0 +1,40 @@
+{
+    "gameinfo": {"tiles": [
+        {
+            "col": 3,
+            "rotatable": true,
+            "orientation": 4,
+            "row": 0,
+            "type": "MirrorTile"
+        },
+        {
+            "col": 0,
+            "rotatable": true,
+            "orientation": 4,
+            "row": 2,
+            "type": "MirrorTile"
+        },
+        {
+            "col": 0,
+            "rotatable": true,
+            "orientation": 4,
+            "row": 4,
+            "type": "LaserTile"
+        },
+        {
+            "col": 3,
+            "rotatable": true,
+            "orientation": 4,
+            "row": 4,
+            "type": "MirrorTile"
+        }
+    ]},
+    "extra tiles": {
+        "CheckPointTiles": 0,
+        "MirrorTiles": 0,
+        "DoubleTiles": 0,
+        "level": 6,
+        "SplitterTiles": 1,
+        "targets": 2
+    }
+}
